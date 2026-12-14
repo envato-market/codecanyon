@@ -49,8 +49,8 @@
     "ironsource_interstitial_id": "DefaultInterstitial",
     "ironsource_rewarded_id": "DefaultRewardedVideo",
     "interstitial_ad_interval": 3,
-    "native_ad_index_2": 4,
-    "native_ad_index_3": 6,
+    "native_ad_index_2": 6,
+    "native_ad_index_3": 9,
     "native_ad_style_wallpaper_list": "large",
     "native_ad_style_exit_dialog": "medium",
     "placement": {
